@@ -90,7 +90,8 @@ Threat	Simple Explanation
 
 9. Insider Threat	Security risk caused by someone within an organization
 
-5. Real-World Example: University Website :-
+
+Real-World Example: University Website :-
 
 Imagine that a university has an online student portal.
 Situation	CIA Principle Violated
