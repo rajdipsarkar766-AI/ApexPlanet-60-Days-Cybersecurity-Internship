@@ -82,13 +82,15 @@ Threat	Simple Explanation
 
 4. DDoS	Overwhelming a service with traffic to disrupt its availability
 
-6. SQL Injection	Exploiting unsafe database queries in an application
+5. Wireless attacks: attacking weak Wi-Fi, for example by cracking a weak password or setting up a fake hotspot.
 
-7. Brute Force	Repeatedly attempting to guess a password
+7. SQL Injection	Exploiting unsafe database queries in an application
 
-8. Social Engineering	Manipulating people into revealing information
+8. Brute Force	Repeatedly attempting to guess a password
 
-9. Insider Threat	Security risk caused by someone within an organization
+9. Social Engineering	Manipulating people into revealing information
+
+10. Insider Threat	Security risk caused by someone within an organization
 
 
 Real-World Example: University Website :-
