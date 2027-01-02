@@ -1,14 +1,28 @@
-# Linux Cheat-Sheet
+# Linux Fundamentals Cheat-Sheet
 
-## Navigation and Files
-| Command | What it does |
-|---|---|
-| `pwd` | Prints the full path of your current working directory. |
-| `ls -la` | Lists all files and folders in detailed view, including hidden files. |
-| `cd` | Changes directory (e.g., `cd Desktop`, `cd ..` to go back, `cd ~` for home). |
-| `mkdir` | Creates a new folder (e.g., `mkdir lab-notes`). |
-| `touch` | Creates an empty file (e.g., `touch notes.txt`). |
-| `cat` | Displays the contents of a file in the terminal (e.g., `cat notes.txt`). |
-| `cp` | Copies a file or folder (e.g., `cp file1.txt backup.txt`). |
-| `mv` | Moves or renames a file or folder (e.g., `mv old.txt new.txt`). |
-| `rm` | Deletes a file (`rm file.txt`) or folder (`rm -r foldername`). |
+## 1. File System Navigation
+| Command | What it does | Example |
+| :--- | :--- | :--- |
+| `pwd` | Shows your current folder path. | `pwd` |
+| `ls` | Lists files and folders (`-la` shows hidden files). | `ls -la` |
+| `cd` | Changes directory (`..` goes back, `~` goes home). | `cd Desktop` |
+
+## 2. File & Directory Permissions
+| Command | What it does | Example |
+| :--- | :--- | :--- |
+| `chmod` | Changes read, write, or execute permissions. | `chmod +x script.sh` |
+| `chown` | Changes the owner and group of a file. | `sudo chown kali:kali file.txt` |
+
+## 3. Package Management
+| Command | What it does | Example |
+| :--- | :--- | :--- |
+| `apt` | Updates, installs, or removes software online. | `sudo apt install nmap` |
+| `dpkg` | Installs local `.deb` files or lists installed apps. | `dpkg -l` |
+
+## 4. Networking Commands
+| Command | What it does | Example |
+| :--- | :--- | :--- |
+| `ifconfig` | Shows your network interfaces and IP address. | `ifconfig eth0` |
+| `ping` | Checks if another machine is reachable. | `ping -c 4 192.168.107.133` |
+| `netstat` | Shows open ports and active connections. | `netstat -tulnp` |
+| `traceroute` | Shows the network hops data takes to a target. | `traceroute 192.168.107.133` |
