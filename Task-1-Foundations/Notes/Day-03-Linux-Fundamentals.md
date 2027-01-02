@@ -11,9 +11,8 @@ Folder	What it holds
 Absolute path: starts from /, such as /home/kali/Documents
 Relative path: starts from where you are, such as Documents
 
-# Linux Cheat-Sheet
 
-# Linux Fundamentals Cheat-Sheet
+# Linux Fundamentals Notes :
 
 ## 1. Move around folders (Navigation)
 - **pwd** — shows which folder you are inside right now.
