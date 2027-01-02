@@ -22,11 +22,11 @@ Build an isolated, safe cybersecurity lab using VMware Workstation 17 Pro so all
    - **Metasploitable2 → Kali (`192.168.107.132`):** 4 transmitted, 4 received, **0% packet loss** (avg RTT: `1.703 ms`).
 
 ## 4. Verification Screenshots
-- [../screenshots/01-kali-linux-vm.png]
-- [../screenshots/02-metasploitable2-vm.png]
-- [../screenshots/03-kali-network-hostonly.jpg]
-- [../screenshots/04-metasploitable2-network-hostonly.png]
-- [../screenshots/05-kali-ping-test.jpg]
-- [../screenshots/06-metasploitable2-ping-test.png]
+![Kali VM](../Screenshots/01-KlaiLinux-VM-VMware.png.png)
+![Metasploitable2 VM](../Screenshots/02-Metasploitable2-VM-VMware.png.png)
+![Kali network](../Screenshots/03-Network-settings-KaliLinux-Hostonly.png.png)
+![Metasploitable2 network](../Screenshots/04-Network-settings-Metasploitable2-Hostonly.png.png)
+![Ping from Kali](../Screenshots/05-ping-test-KaliiLinux.png.png)
+![Ping from Metasploitable2](../Screenshots/06-ping-test-Metasploitable2.png.png)
 
-This screenshots are in the screen shot Folder
+This screenshots are in the screenshot Folder
