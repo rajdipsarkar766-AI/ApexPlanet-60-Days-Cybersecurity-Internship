@@ -1,15 +1,14 @@
-
 # Linux Cheat-Sheet
 
 ## Navigation and Files
 | Command | What it does |
 |---|---|
-| pwd | |
-| ls -la | |
-| cd | |
-| mkdir | |
-| touch | |
-| cat | |
-| cp | |
-| mv | |
-| rm | |
+| `pwd` | Prints the full path of your current working directory. |
+| `ls -la` | Lists all files and folders in detailed view, including hidden files. |
+| `cd` | Changes directory (e.g., `cd Desktop`, `cd ..` to go back, `cd ~` for home). |
+| `mkdir` | Creates a new folder (e.g., `mkdir lab-notes`). |
+| `touch` | Creates an empty file (e.g., `touch notes.txt`). |
+| `cat` | Displays the contents of a file in the terminal (e.g., `cat notes.txt`). |
+| `cp` | Copies a file or folder (e.g., `cp file1.txt backup.txt`). |
+| `mv` | Moves or renames a file or folder (e.g., `mv old.txt new.txt`). |
+| `rm` | Deletes a file (`rm file.txt`) or folder (`rm -r foldername`). |
