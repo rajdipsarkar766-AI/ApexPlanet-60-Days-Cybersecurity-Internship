@@ -29,4 +29,4 @@ Build an isolated, safe cybersecurity lab using VMware Workstation 17 Pro so all
 ![Ping from Kali](../Screenshots/05-ping-test-KaliiLinux.png.png)
 ![Ping from Metasploitable2](../Screenshots/06-ping-test-Metasploitable2.png.png)
 
-This screenshots are in the screenshot Folder
+This screenshots are also keep in the screenshot Folder 
