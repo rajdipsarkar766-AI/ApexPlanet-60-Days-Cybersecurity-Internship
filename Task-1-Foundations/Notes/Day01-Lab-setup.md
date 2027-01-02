@@ -1,1 +1,32 @@
 
+LAB-SETUP-NOTES :-
+
+# Lab Environment Setup
+
+## 1. Objective
+Build an isolated, safe cybersecurity lab using VMware Workstation 17 Pro so all scanning, packet capture, and penetration testing exercises stay completely separate from the host PC and the public internet.
+
+## 2. Virtual Machines & Hardware Allocation
+| Machine | Role | RAM | CPU | Disk | Network Mode | IP Address (`eth0`) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Kali Linux (`kali-linux-2026.2-vmware-amd64`)** | Attacker | 2 GB (2048 MB) | 4 | 80.1 GB | Host-Only | `192.168.107.132/24` |
+| **Metasploitable2 (`Metasploitable2-Linux`)** | Target | 512 MB | 1 | 8 GB | Host-Only | `192.168.107.133/24` |
+
+## 3. Setup Steps Performed
+1. Opened **VMware Workstation 17 Pro** on Windows.
+2. Imported **Kali Linux 2026.2** and **Metasploitable2** virtual machines.
+3. Configured the Network Adapter on both VMs to **Host-Only** so the intentionally vulnerable target stays isolated on the private `192.168.107.0/24` subnet.
+4. Booted both VMs and verified IP configuration using `ip a` (Kali) and `ifconfig eth0` (Metasploitable2).
+5. Verified two-way connectivity using `ping -c 4`:
+   - **Kali → Metasploitable2 (`192.168.107.133`):** 4 transmitted, 4 received, **0% packet loss** (avg RTT: `1.748 ms`).
+   - **Metasploitable2 → Kali (`192.168.107.132`):** 4 transmitted, 4 received, **0% packet loss** (avg RTT: `1.703 ms`).
+
+## 4. Verification Screenshots
+- [../screenshots/01-kali-linux-vm.png]
+- [../screenshots/02-metasploitable2-vm.png]
+- [../screenshots/03-kali-network-hostonly.jpg]
+- [../screenshots/04-metasploitable2-network-hostonly.png]
+- [../screenshots/05-kali-ping-test.jpg]
+- [../screenshots/06-metasploitable2-ping-test.png]
+
+This screenshots are in the screen shot Folder
