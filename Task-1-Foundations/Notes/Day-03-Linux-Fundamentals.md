@@ -13,15 +13,23 @@ Relative path: starts from where you are, such as Documents
 
 # Linux Cheat-Sheet
 
-## Navigation and Files
-| Command | What it does |
-|---|---|
-| `pwd` | Prints the full path of your current working directory. |
-| `ls -la` | Lists all files and folders in detailed view, including hidden files. |
-| `cd` | Changes directory (e.g., `cd Desktop`, `cd ..` to go back, `cd ~` for home). |
-| `mkdir` | Creates a new folder (e.g., `mkdir lab-notes`). |
-| `touch` | Creates an empty file (e.g., `touch notes.txt`). |
-| `cat` | Displays the contents of a file in the terminal (e.g., `cat notes.txt`). |
-| `cp` | Copies a file or folder (e.g., `cp file1.txt backup.txt`). |
-| `mv` | Moves or renames a file or folder (e.g., `mv old.txt new.txt`). |
-| `rm` | Deletes a file (`rm file.txt`) or folder (`rm -r foldername`). |
+# Linux Fundamentals Cheat-Sheet
+
+## 1. Move around folders (Navigation)
+- **pwd** — shows which folder you are inside right now.
+- **ls** — shows all files inside the folder (`ls -la` shows hidden files and details).
+- **cd foldername** — goes into a folder (`cd ..` goes back one step).
+
+## 2. Control who can open files (Permissions)
+- **chmod** — changes who can read, write, or run a file (example: `chmod +x script.sh` lets you run it).
+- **chown** — changes the owner of a file (example: `sudo chown kali file.txt`).
+
+## 3. Install and update software (Packages)
+- **apt** — downloads and installs apps from the internet (example: `sudo apt update` then `sudo apt install nmap`).
+- **dpkg** — installs an app file you already downloaded (example: `sudo dpkg -i app.deb`).
+
+## 4. Check your network (Networking)
+- **ifconfig** — shows your IP address.
+- **ping `<IP>`** — checks if another computer is reachable (example: `ping -c 4 192.168.107.133`).
+- **netstat** — shows open ports and active connections (example: `netstat -tulnp`).
+- **traceroute `<IP>`** — shows the path data takes to reach a target.
